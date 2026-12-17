@@ -1,34 +1,21 @@
-# Vodafone Business Navigation Assistant
+# Next.js template
 
-## Project Overview
-A Python-based chatbot prototype developed during the Vodafone Promo Engine internship.
+This is a Next.js template with shadcn/ui.
 
-The chatbot helps users navigate the Vodafone Business platform by answering questions using a predefined Knowledge Base.
+## Adding components
 
-## Technologies Used
-- Python
-- Ollama
-- Qwen 2.5 (7B)
-- JSON
-- VS Code
+To add components to your app, run the following command:
 
-## How It Works
-1. The user submits a question through the chatbot.
-2. Python retrieves the Knowledge Base.
-3. The question and relevant knowledge are sent to the locally running Ollama model.
-4. The model generates a response based strictly on the available Knowledge Base.
-5. If the requested information is unavailable, the chatbot provides a predefined fallback response.
+```bash
+npx shadcn@latest add button
+```
 
-## Requirements
-- Python
-- Ollama
-- Qwen 2.5 (7B)
+This will place the ui components in the `components` directory.
 
-## Running the Project
-1. Install the required Python dependencies.
-2. Install Ollama and download the Qwen 2.5 (7B) model.
-3. Start the Ollama service.
-4. Run `AgentTest.py`.
+## Using components
 
-## Note
-This is a prototype developed for internship purposes.
+To use the components in your app, import them as follows:
+
+```tsx
+import { Button } from "@/components/ui/button";
+```
